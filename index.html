@@ -3,6 +3,7 @@
 <head>
     <title>Jenkins Docker CI/CD</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <style>
         * {
             margin: 0;
@@ -13,7 +14,7 @@
 
         body {
             height: 100vh;
-            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            background: linear-gradient(135deg, #141e30, #243b55, #1f4068);
             display: flex;
             justify-content: center;
             align-items: center;
@@ -21,75 +22,83 @@
         }
 
         .container {
-            background: rgba(255, 255, 255, 0.1);
-            padding: 40px;
-            border-radius: 15px;
-            backdrop-filter: blur(10px);
+            background: rgba(255, 255, 255, 0.08);
+            padding: 45px;
+            border-radius: 20px;
+            backdrop-filter: blur(15px);
             text-align: center;
-            width: 400px;
-            box-shadow: 0 15px 25px rgba(0,0,0,0.5);
-            animation: fadeIn 1.5s ease-in-out;
+            width: 420px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+            animation: fadeIn 1.2s ease-in-out;
+            border: 1px solid rgba(255,255,255,0.2);
         }
 
         h1 {
-            font-size: 28px;
+            font-size: 30px;
             margin-bottom: 15px;
-            color: #00ffd5;
+            background: linear-gradient(to right, #00f2fe, #4facfe);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
         }
 
         p {
             margin: 10px 0;
             font-size: 16px;
+            opacity: 0.9;
         }
 
         .status {
-            margin-top: 20px;
-            padding: 10px;
-            background: #00ff99;
+            margin-top: 25px;
+            padding: 12px;
+            background: linear-gradient(to right, #00c853, #64dd17);
             color: black;
-            border-radius: 8px;
+            border-radius: 10px;
             font-weight: bold;
+            letter-spacing: 1px;
+            box-shadow: 0 0 15px rgba(0,255,0,0.6);
         }
 
         .btn {
-            margin-top: 20px;
-            padding: 10px 20px;
-            background: #ff416c;
-            background: linear-gradient(to right, #ff4b2b, #ff416c);
+            margin-top: 25px;
+            padding: 12px 28px;
+            background: linear-gradient(to right, #ff512f, #dd2476);
             border: none;
-            border-radius: 25px;
+            border-radius: 30px;
             color: white;
             cursor: pointer;
-            transition: 0.3s;
-            font-size: 14px;
+            transition: 0.4s ease;
+            font-size: 15px;
+            letter-spacing: 1px;
         }
 
         .btn:hover {
-            transform: scale(1.1);
-            box-shadow: 0 0 15px #ff416c;
-        }
-
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(-20px); }
-            to { opacity: 1; transform: translateY(0); }
+            transform: scale(1.08);
+            box-shadow: 0 0 20px #ff416c;
         }
 
         footer {
-            margin-top: 25px;
-            font-size: 12px;
-            opacity: 0.7;
+            margin-top: 30px;
+            font-size: 13px;
+            opacity: 0.75;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-25px); }
+            to { opacity: 1; transform: translateY(0); }
         }
     </style>
 </head>
+
 <body>
 
     <div class="container">
-        <h1>🚀 CI/CD Pipeline</h1>
-        <p>Hello Vaishh 👋</p>
-        <p>Your Jenkins + Docker Deployment is Running Successfully!</p>
+        <h1>CI/CD Pipeline</h1>
+
+        <p>Hello Vaishh</p>
+        <p>Your Jenkins and Docker deployment is running successfully.</p>
 
         <div class="status">
-            ✅ Build Status: SUCCESS
+            BUILD STATUS : SUCCESS
         </div>
 
         <button class="btn" onclick="showMessage()">Check Deployment</button>
@@ -101,7 +110,7 @@
 
     <script>
         function showMessage() {
-            alert("🎉 Your CI/CD Pipeline is Working Perfectly!");
+            alert("Your CI/CD Pipeline is Working Successfully.");
         }
     </script>
 
