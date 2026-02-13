@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Jenkins Docker CI/CD</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            height: 100vh;
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+        }
+
+        .container {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 40px;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+            text-align: center;
+            width: 400px;
+            box-shadow: 0 15px 25px rgba(0,0,0,0.5);
+            animation: fadeIn 1.5s ease-in-out;
+        }
+
+        h1 {
+            font-size: 28px;
+            margin-bottom: 15px;
+            color: #00ffd5;
+        }
+
+        p {
+            margin: 10px 0;
+            font-size: 16px;
+        }
+
+        .status {
+            margin-top: 20px;
+            padding: 10px;
+            background: #00ff99;
+            color: black;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+
+        .btn {
+            margin-top: 20px;
+            padding: 10px 20px;
+            background: #ff416c;
+            background: linear-gradient(to right, #ff4b2b, #ff416c);
+            border: none;
+            border-radius: 25px;
+            color: white;
+            cursor: pointer;
+            transition: 0.3s;
+            font-size: 14px;
+        }
+
+        .btn:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 15px #ff416c;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        footer {
+            margin-top: 25px;
+            font-size: 12px;
+            opacity: 0.7;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>🚀 CI/CD Pipeline</h1>
+        <p>Hello Vaishh 👋</p>
+        <p>Your Jenkins + Docker Deployment is Running Successfully!</p>
+
+        <div class="status">
+            ✅ Build Status: SUCCESS
+        </div>
+
+        <button class="btn" onclick="showMessage()">Check Deployment</button>
+
+        <footer>
+            Deployed using Jenkins Pipeline | Docker | GitHub
+        </footer>
+    </div>
+
+    <script>
+        function showMessage() {
+            alert("🎉 Your CI/CD Pipeline is Working Perfectly!");
+        }
+    </script>
+
+</body>
+</html>
